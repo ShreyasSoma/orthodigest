@@ -1,18 +1,18 @@
 {
-  "topic": "bone tumour and oncology",
-  "topic_display": "Bone Tumour and Oncology",
-  "date": "November 22, 2026",
+  "topic": "orthopaedic trauma",
+  "topic_display": "Orthopaedic Trauma",
+  "date": "November 29, 2026",
   "paper1": {
-    "title": "Outcomes of a long modular uncemented femoral stem for reconstruction in metastatic femoral disease.",
-    "journal": "The bone & joint journal",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42966365/",
+    "title": "Development of a 3D CT-based convolutional neural network for automated detection and classification of acetabular fractures.",
+    "journal": "Injury",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43097895/",
     "citation_count": null
   },
   "paper2": {
-    "title": "Addition of ifosfamide and etoposide to standard chemotherapy for Ewing's sarcoma and primitive neuroectodermal tumor of bone.",
-    "journal": "The New England journal of medicine",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/12594313/",
-    "citation_count": 1255
+    "title": "Orthogeriatric care models and outcomes in hip fracture patients: a systematic review and meta-analysis.",
+    "journal": "Journal of orthopaedic trauma",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23912859/",
+    "citation_count": 558
   },
   "subscriber_count": 37
 }
