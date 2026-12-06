@@ -1,18 +1,18 @@
 {
-  "topic": "orthopaedic trauma",
-  "topic_display": "Orthopaedic Trauma",
-  "date": "November 29, 2026",
+  "topic": "orthobiologics",
+  "topic_display": "Orthobiologics",
+  "date": "December 06, 2026",
   "paper1": {
-    "title": "Development of a 3D CT-based convolutional neural network for automated detection and classification of acetabular fractures.",
-    "journal": "Injury",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43097895/",
+    "title": "Osteoarthritic joint mesenchymal stromal cells outperform patient-matched adipose mesenchymal stromal cells in anti-inflammatory potential in osteoarthritis.",
+    "journal": "Stem cells translational medicine",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43113152/",
     "citation_count": null
   },
   "paper2": {
-    "title": "Orthogeriatric care models and outcomes in hip fracture patients: a systematic review and meta-analysis.",
-    "journal": "Journal of orthopaedic trauma",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/23912859/",
-    "citation_count": 558
+    "title": "Porosity of 3D biomaterial scaffolds and osteogenesis.",
+    "journal": "Biomaterials",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15860204/",
+    "citation_count": 6562
   },
   "subscriber_count": 37
 }
