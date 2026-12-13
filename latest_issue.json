@@ -1,18 +1,18 @@
 {
-  "topic": "orthobiologics",
-  "topic_display": "Orthobiologics",
-  "date": "December 06, 2026",
+  "topic": "spine surgery",
+  "topic_display": "Spine Surgery",
+  "date": "December 13, 2026",
   "paper1": {
-    "title": "Osteoarthritic joint mesenchymal stromal cells outperform patient-matched adipose mesenchymal stromal cells in anti-inflammatory potential in osteoarthritis.",
-    "journal": "Stem cells translational medicine",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43113152/",
+    "title": "ACDF Versus PCDF Versus Laminoplasty for Multilevel Cervical Myelopathy : A Systematic Review and Meta-Analysis.",
+    "journal": "Spine",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42773920/",
     "citation_count": null
   },
   "paper2": {
-    "title": "Porosity of 3D biomaterial scaffolds and osteogenesis.",
-    "journal": "Biomaterials",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/15860204/",
-    "citation_count": 6562
+    "title": "Laminectomy plus Fusion versus Laminectomy Alone for Lumbar Spondylolisthesis.",
+    "journal": "The New England journal of medicine",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27074067/",
+    "citation_count": 471
   },
   "subscriber_count": 37
 }
