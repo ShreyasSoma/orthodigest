@@ -1,18 +1,18 @@
 {
-  "topic": "spine surgery",
-  "topic_display": "Spine Surgery",
-  "date": "December 13, 2026",
+  "topic": "sports medicine",
+  "topic_display": "Sports Medicine",
+  "date": "December 20, 2026",
   "paper1": {
-    "title": "ACDF Versus PCDF Versus Laminoplasty for Multilevel Cervical Myelopathy : A Systematic Review and Meta-Analysis.",
-    "journal": "Spine",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42773920/",
+    "title": "Posterior tibial slope in pediatric anterior cruciate ligament reconstruction: risk, measurement, and the emerging role of guided growth.",
+    "journal": "Journal of pediatric orthopedics. Part B",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43177854/",
     "citation_count": null
   },
   "paper2": {
-    "title": "Laminectomy plus Fusion versus Laminectomy Alone for Lumbar Spondylolisthesis.",
-    "journal": "The New England journal of medicine",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/27074067/",
-    "citation_count": 471
+    "title": "Clinical efficacy of the microfracture technique for articular cartilage repair in the knee: an evidence-based systematic analysis.",
+    "journal": "The American journal of sports medicine",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19251676/",
+    "citation_count": 925
   },
   "subscriber_count": 37
 }
