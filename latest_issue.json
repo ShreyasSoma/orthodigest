@@ -1,18 +1,18 @@
 {
-  "topic": "sports medicine",
-  "topic_display": "Sports Medicine",
-  "date": "December 20, 2026",
+  "topic": "total joints",
+  "topic_display": "Total Joints",
+  "date": "December 27, 2026",
   "paper1": {
-    "title": "Posterior tibial slope in pediatric anterior cruciate ligament reconstruction: risk, measurement, and the emerging role of guided growth.",
-    "journal": "Journal of pediatric orthopedics. Part B",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43177854/",
+    "title": "Enhanced Fixation Surfaces Have No Benefit on Acetabular Cup Survivorship in Primary THA: A Registry-based Comparative Study.",
+    "journal": "Clinical orthopaedics and related research",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242695/",
     "citation_count": null
   },
   "paper2": {
-    "title": "Clinical efficacy of the microfracture technique for articular cartilage repair in the knee: an evidence-based systematic analysis.",
-    "journal": "The American journal of sports medicine",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/19251676/",
-    "citation_count": 925
+    "title": "Mild hypothermia increases blood loss and transfusion requirements during total hip arthroplasty.",
+    "journal": "Lancet (London, England)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8569362/",
+    "citation_count": 965
   },
   "subscriber_count": 37
 }
